@@ -10,5 +10,5 @@ Finally, one ends with a collection of configuration of the system that can be u
 [1]: https://doi.org/10.1016/0003-4916(81)90074-9
 [2]: http://www.worldscientific.com/worldscibooks/10.1142/8229
 
-## Implementation
-The code is structured so that it should be (I hope) very easy to see what's going on.
+## Structure and implementation
+The code is structured so that it should be (I hope) very easy to see what's going on. In the directory ``src/`` there is the main code ``1d_pimc.cc`` and the needed libraries, while the required headers are placed in the ``include`` directory. Final executable file will compiled by the ``makefile`` and put into the ``bin`` folder. The ``data`` directory is intended to contain both the ``init`` file need by the simulation and the output file that will be produced.
