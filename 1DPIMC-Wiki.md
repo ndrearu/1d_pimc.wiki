@@ -24,7 +24,7 @@ UNDER CONSTRUCTION
 ## Structure of the code
 UNDER CONSTRUCTION
 
-## Write the Init file
+## Init file and run
 UNDER CONSTRUCTION
 
 ## Output files
