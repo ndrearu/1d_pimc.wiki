@@ -1,1 +1,3 @@
-Welcome to the 1d_pimc wiki!
+# 1DPIMC WIKI
+
+Welcome to the 1DPIMC project Wiki.
