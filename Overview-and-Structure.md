@@ -5,7 +5,10 @@ The key point of the Path Integral (PI) formulation of Quantum Mechanics lies in
 
 MC method is based on the use of Markov chains in order to perform an importance sampling of the system configurations which are weighted by the Boltzmann factor. A chain is constructed configuration by configuration with Metropolis steps (a concise summary of the method is also contained in the first reference above, while a more detailed introduction can be found in [Rothe (1992)][2]). More in details, the step used in the update algorithm of the program is a simple move of the positions of the particles in a certain time-slice, repeated over all the configuration points. The random move is distributed uniformly in a interval with length proportional to the square root of _tau_ so as to keep the acceptance stable (this trick has been proposed in [Creutz and Freedman (1981)][1] in the case of one particles in harmonic potential, but it is not guaranteed to work in other cases).
 
-Finally, one ends with a collection of configuration of the system that can be used to compute whatever we want from the system. However, it is clear that, depending on the essential or critical behavior of the system studied, the actual running and planning of the simulations can be less or more involved. Autocorrelation between configurations, finite size effects or critical behaviors while reaching the continuum limit are all phenomena that can be taken into account. But this is another story...
+Finally, one ends with a collection of configuration of the system that can be used to compute whatever we want from the system. However, it is clear that, depending on the essential or critical behavior of the system studied, the actual running and planning of the simulations can be less or more involved. Autocorrelation between configurations, finite size effects or critical behaviors while reaching the continuum limit are all phenomena that must be taken into account. But this is another story...
 
 [1]: https://doi.org/10.1016/0003-4916(81)90074-9
 [2]: http://www.worldscientific.com/worldscibooks/10.1142/8229
+
+## Implementation
+The code is structured so that it should be (I hope) very easy to see what's going on.
