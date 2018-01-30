@@ -10,12 +10,12 @@ _____
 
 ## Contents
 
-1) [Overview](#Overview)
-2) [Structure of the code](#Structure-of-the-code)
-3) [Init file and run](#Init-file-and-run)
-4) [Output files](#Output-files)
-5) [Add or modify potentials](#Add-or-modify-potentials)
-6) [Possible mods](#Possible-mods)
+1) [Overview](#overview)
+2) [Structure of the code](#structure-of-the-code)
+3) [Init file and run](#init-file-and-run)
+4) [Output files](#output-files)
+5) [Add or modify potentials](#add-or-modify-potentials)
+6) [Possible mods](#possible-mods)
 
 
 ## Overview
