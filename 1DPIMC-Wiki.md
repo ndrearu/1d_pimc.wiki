@@ -8,9 +8,30 @@ Here you will find some documentation about the code and how to use it. To get s
 
 ## Contents
 
-1) Overview
-2) Structure of the code
-3) How to write ``init`` file
-4) Output files
-5) Potentials
-6) Hack the code
+1) [Overview](#Overview)
+2) [Structure of the code](#Structure-of-the-code)
+3) [Init file and run](#Init-file-and-run)
+4) [Output files](#Output-files)
+5) [Add or modify potentials](#Add-or-modify-potentials)
+6) [Possible mods](#Hack-the-code)
+
+_____
+
+
+## Overview
+UNDER CONSTRUCTION
+
+## Structure of the code
+UNDER CONSTRUCTION
+
+## Write the Init file
+UNDER CONSTRUCTION
+
+## Output files
+UNDER CONSTRUCTION
+
+## Add or modify potentials
+UNDER CONSTRUCTION
+
+## Possible mods
+UNDER CONSTRUCTION
