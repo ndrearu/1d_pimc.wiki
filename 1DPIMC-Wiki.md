@@ -6,6 +6,8 @@ Welcome to the **Wiki page of the 1DPIMC project**.
 
 Here you will find some documentation about the code and how to use it. To get started, look at the [Readme](https://github.com/ndrearu/1d_pimc/blob/master/README.md) file in the repository.
 
+_____
+
 ## Contents
 
 1) [Overview](#Overview)
@@ -14,8 +16,6 @@ Here you will find some documentation about the code and how to use it. To get s
 4) [Output files](#Output-files)
 5) [Add or modify potentials](#Add-or-modify-potentials)
 6) [Possible mods](#Hack-the-code)
-
-_____
 
 
 ## Overview
