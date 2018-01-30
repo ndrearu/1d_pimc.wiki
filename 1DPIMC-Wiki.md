@@ -15,7 +15,7 @@ _____
 3) [Init file and run](#Init-file-and-run)
 4) [Output files](#Output-files)
 5) [Add or modify potentials](#Add-or-modify-potentials)
-6) [Possible mods](#Hack-the-code)
+6) [Possible mods](#Possible-mods)
 
 
 ## Overview
