@@ -18,8 +18,5 @@ The code is structured so that it should be (I hope) very easy to see what's goi
 │   ├── pimcclass.h
 │   └── potentials.h
 └── data
-    ├── accpt
-    ├── confs
-    ├── init
-    └── meas
+    └── init
 ```
