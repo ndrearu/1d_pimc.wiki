@@ -4,7 +4,7 @@ For starters, compile the code through the ``makefile``. The executable file ``1
 ~$ ./bin/1d_pimc data/
 ```
 
-Here a description of the ``init file`` structure and the needed parameters:
+where the ``init`` file prototype is the following
 
 ```
 Nparticle # The numbers of particle in the system
@@ -20,5 +20,7 @@ V2pars    # Same as before
 
 MCsteps   # Number of MC steps performed by the simulation
 MCeach    # How often configurations and measures be computed and printed
-MCstart	  # Boolean with 0 if cold start and 1 if saved conf must be loaded
+MCstart	  # Boolean with 0 if cold start and 1 if saved configuration must be loaded
 ```
+
+Some of the parameters are quite self-explanatory, but some important remarks are needed. 
