@@ -92,6 +92,6 @@ Lets now see what happens when the programs run. If the parameters specified in 
 
  ////////////////
 ```
-The first part is just a rewrite of the ``init`` file correctly read. Then, when the ``PIMCClass`` is created, information about the system and the simulation are printed. Among them, the ``PIMCDelta` parameter is the size of the interval in which a random move is allowed; the dimensionless system temperature is just the inverse of the product _Nt*tau_; the ``_OPENMP`` variable is defined if ``-fopenmp`` flag is used to compile the code and the number of thread used is printed (see [Settings OPENMP][1] to know how to set the number of threads). Finally, the correct end of the MC run is signaled by the happy _Done!_ at the end and the results are printed to the output files.
+The first part is just a rewrite of the ``init`` file correctly read. Then, when the ``PIMCClass`` is created, information about the system and the simulation are printed. Among them, the ``PIMCDelta`` parameter is the size of the interval in which a random move is allowed; the dimensionless system temperature is just the inverse of the product _Nt*tau_; the ``_OPENMP`` variable is defined if ``-fopenmp`` flag is used to compile the code and the number of thread used is printed (see [Settings OPENMP][1] to know how to set the number of threads). Finally, the correct end of the MC run is signaled by the happy _Done!_ at the end and the results are printed to the output files.
 
 [1]: https://github.com/ndrearu/1d_pimc/wiki/Settings-OPENMP
