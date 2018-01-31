@@ -23,4 +23,4 @@ MCeach    # How often configurations and measures be computed and printed
 MCstart	  # Boolean with 0 if cold start and 1 if saved configuration must be loaded
 ```
 
-Some of the parameters are quite self-explanatory, but some important remarks are needed. First, the system will live in a box with length ``boxlength`` centered at the origin, i.e. in the range [_-boxlength/2_,+_boxlength/2]. The boundaries effects should become negligible if the size of the box turns out to be large with respect to the relevant physical scale of the system. 
+Some of the parameters are quite self-explanatory, but some important remarks are needed. First, the system will live in a box with size ``boxlength`` centered at the origin, i.e. in the range [_-L/2_,+_L/2_] where _L_ is the boxlegth value. The boundaries effects should become negligible if the size of the box turns out to be large with respect to the relevant physical scale of the system. 
