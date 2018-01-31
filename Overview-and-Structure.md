@@ -27,8 +27,8 @@ Now lets comment briefly the single parts of the code, so that at the end it wil
 - ``iostruct.*`` files contain the definition of the struct ``PIMCParams`` which is a container of all the parameters needed by the program which are read from the ``init`` file. The program provides also some simple routines allowing to manage the parameters, check the integrity and correctness of its values or print on screen.
 - ``pathclass.*`` defines the actual path of the system, represented by a class ``Path``. The core member is the configuration path which is essentially a one-dimensional array of dimension _Np*Nt_ where _Np_ is the number of particles and _Nt_ the number of imaginary time slices. Elements of the path, e.g. the position of a certain particle in a certain time slice, are accessed or modified by using a superindex _n_ that unpacks the configuration array which have the following geometry
   ```
-         first particle                 second particle      last particle
-          |                              |                   |
-  path = [x_0^0, x_1^0, ..., x_(Nt-1)^0, x_0^1, x_1^1, ... , x_0^(Np-1), ... x_(Nt-1)^(Np-1)]
+         first particle                 second       last particle
+          |                              |            |
+  path = [x_0^0, x_1^0, ..., x_(Nt-1)^0, x_0^1, ... , x_0^(Np-1), ... x_(Nt-1)^(Np-1)]
   ```
-  i.e. the single particle paths are appendend one ofter the other. The class ``PIMCParams`` contains also useful functions allowing to access and modify the path values. For example, the member function ``get_next_timeslice(int n)` returns the timeslice next to that corresponding to the _n_ position, using periodic boundary conditions as required by the PIMC. In the same way one can ask the distance between a particles and its right or left neighbor, or the index of it, using member function such as ``get_right_distance(int n)`` and so on.
+  i.e. the single particle paths are appendend one ofter the other. The class ``PIMCParams`` contains also useful functions allowing to access and modify the path values. For example, the member function ``get_next_timeslice(int n)`` returns the timeslice next to that corresponding to the _n_ position, using periodic boundary conditions as required by the PIMC. In the same way one can ask the distance between a particles and its right or left neighbor, or the index of it, using member function such as ``get_right_distance(int n)`` and so on.
