@@ -22,4 +22,4 @@ Now some words about the implementation of the multi-thread update. The Metropol
 4) Do the update working on parallel on the threads.
 5) Switch to the remaining time-slices and repeat from 2)
 
- This is _thread-safe__ both the case of right or left derivative and with whatever form of the interaction potential. This last statement is true because all the time-slice (and hence all the position of the particles)
+This is _thread-safe_: at each thread corresponds a different random number generator, so its state is accessed only by its thread; accessing the next or the previous time-slice (for example if one uses a right or left derivative) is safe since even and odd time-slices are separated; the other particles positions are kept fixed since each thread works controls all the time-slice (this is needed if the interaction potential is long-ranged).
