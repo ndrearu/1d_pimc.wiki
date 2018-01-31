@@ -21,3 +21,11 @@ The code is structured so that it should be (I hope) very easy to see what's goi
     └── data
         └── init
 ```
+
+Now lets comment briefly the single parts of the code, so that at the end it will be clear how the main program works and uses all the ingredients.
+
+- ``iostruct.*`` files contain the definition of the struct ``PIMCParams`` which is a container of all the parameters needed by the program which are read from the ``init`` file. The program provides also some simple routines allowing to manage the parameters, check the integrity and correctness of its values or print on screen.
+- ``pathclass.*`` defines the actual path of the system, represented by a class ``Path``. The core member is the configuration path which is essentially a one-dimensional array of dimension _Np*Nt_ where _Np_ is the number of particles and _Nt_ the number of imaginary time slices. The
+
+
+Elements of the path, e.g. the position of a certain particle in a certain time slice) are accessed by using a superindex _n_ which follows the 
