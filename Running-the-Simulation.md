@@ -23,4 +23,21 @@ MCeach    # How often configurations and measures be computed and printed
 MCstart	  # Boolean with 0 if cold start and 1 if saved configuration must be loaded
 ```
 
-Some of the parameters are quite self-explanatory, but some important remarks are needed. First, the system will live in a box with size ``boxlength`` centered at the origin, i.e. in the range [_-L/2_,+_L/2_] where _L_ is the boxlegth value. The boundaries effects should become negligible if the size of the box turns out to be large with respect to the relevant physical scale of the system. 
+The first parameters are quite self-explanatory, but some important remarks are needed for the others. First, the system will live in a box with size ``boxlength`` centered at the origin, i.e. in the range [_-L/2_,+_L/2_] where _L_ is the boxlegth value. Finite size effects should become negligible if the box is large enough with respect to the relevant physical scale of the system. The ``V1form`` and ``V2form`` must be chosen among the potentials defined in ``potentials.h``. Then, one must enter the number of constants needed in the definition of the potential and assign their values. For example, if we want to set the harmonic potential, we have
+```c++
+# this is wrote in potentials.cc where all the potentials are defined
+double V1harmonic(double* par, double x){
+  return par[0]*(x-par[1])*(x-par[1]);
+}
+
+# this is a part of the V1 wrapper in which the name of the potential is defined
+...
+else if(V1form=="harmonic") V1 = std::bind(V1harmonic,V1par,_1);
+...
+```
+hence it is a function of a position (being a one-particle potential) and of two constant parameters, so in the ``init`` file it must be called in the following way
+```
+V1form harmonic
+V1pars 2 1.0 0.5
+```
+where we set the potential to be centered at _x=0.5_ with harmonic constant _1.0_.
