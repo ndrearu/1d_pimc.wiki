@@ -51,3 +51,44 @@ The first parameters are quite self-explanatory, but some important remarks are 
 - The last three parameters are all related to the MC simulation. The ``MCeach`` value can be chosen in order to avoid collecting too autocorrelated configurations for a subsequent analysis and measure of the data. This is obviously strongly related to the nature of the physical system one is studying.
 
 - If a cold start is selected via ``MCstart`` equal to 0, then the simulation will start using a completely ordered first configuration: each particle trajectory is set as straight path, the particle separated by a given amount (which is reduced automatically if the boxlength is not big enough). In the case of hot start, the program will look for a ``confs`` file in the working directory and will read the last one (an integrity check is performed). This configuration will be used as start in the MC chain, and the outputs will be appended to the existing files. If it is not the case, the old files in the working directory will be overwritten by the new simulation.
+
+Lets now see what happens when the programs run. If the parameters specified in the ``init`` file are not correct or there is some problem (e.g. wrong name of working directory, file not found, incorrect form of the ``confs`` file in hot start...), error messages will be printed on screen telling you what's wrong. This is done before defining classes and structure. Conversely, if it is all OK, during the run a screen output will give you some information about what's going on. Here an example:
+```
+ /////1DPIMC/////
+
+ [Reading input file]
+ Np:		4
+ Nt:		100
+ tau:		0.1
+ mass:		1
+ boxlength:	100
+ V1 form:	harmonic
+ V1 nofpars:	2
+ V1 pars:	3 0 
+ V2 form:	nointeraction
+ V2 nofpars:	1
+ V2 pars:	0 
+ MCsteps:	5000
+ MCeach:	10
+ MCstart:	0
+
+ [PIMC setup]
+ Working directory:	data/
+ Configuration file:	data/confs
+ Measures file:		data/meas
+ Acceptance file:	data/accpt
+ Path config size is 3.125Kb.
+ Number of saved confs is 500
+ Estimated configs file size 1.52588Mb.
+ System temperature is 0.1
+ PIMC Delta value set to 0.632456
+ Path initialized with cold start
+ Straigth paths in range [-0.948683,0.948683]
+ Defined _OPENMP: using 2 threads
+
+ [PIMC run]
+ Running: ========================= Done! 
+ Data printed on outfiles.
+
+ ////////////////
+```
