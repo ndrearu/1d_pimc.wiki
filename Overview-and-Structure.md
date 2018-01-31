@@ -35,6 +35,6 @@ Now lets comment briefly the single parts of the code, so that at the end it wil
 
 - ``potentials.*`` contain the definitions of the potentials of the actions, one-particle (trap or external fields) or two-particle (interaction terms). Potentials added here are selected by the ``init`` file and the functions are binded through two wrappers which return the actual potential used in the simulation as a function of one variable (the particle position in the one-particle term) or two (the interaction term that needs the position of the two interacting particles). More details on this and how to add new potential are reported in the [Setting Potentials][1] section of this Wiki.
 
-- ``pimcclass.*`` is the core class of the MC simulation.
+- ``pimcclass.*`` is the core of the MC simulation code. It is a class which takes as argument the parameters read from the ``init`` file in the struct ``PIMCParams``. Then, it creates the ``Path`` which will be used in the simulation and initialize it as specified; it binds the potentials selected from ``potential.*`` and prepare the random number generator that will be used in the MC. The class contains member functions that compute the action contributes which come from the kinetic term and the potentials. Once the system is prepared, the MC simulation can be performed via the member function ``update_path()`` which implements the Metropolis step repeated over all the configuration.
 
 [1]: https://github.com/ndrearu/1d_pimc/wiki/Setting-Potentials
