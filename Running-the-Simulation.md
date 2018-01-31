@@ -28,22 +28,22 @@ The first parameters are quite self-explanatory, but some important remarks are 
 - The system will live in a box with size ``boxlength`` centered at the origin, i.e. in the range [_-L/2_,+_L/2_] where _L_ is the boxlegth value. Finite size effects should become negligible if the box is large enough with respect to the relevant physical scale of the system. 
 
 - The ``V1form`` and ``V2form`` must be chosen among the potentials defined in ``potentials.h``. Then, one must enter the number of constants needed in the definition of the potential and assign their values. For example, if we want to set the harmonic potential, we have
- ```c++
- // this is wrote in potentials.cc where all the potentials are defined
- double V1harmonic(double* par, double x){
-   return par[0]*(x-par[1])*(x-par[1]);
- }
+  ```c++
+  // this is wrote in potentials.cc where all the potentials are defined
+  double V1harmonic(double* par, double x){
+    return par[0]*(x-par[1])*(x-par[1]);
+  }
+  
+  // this is a part of the V1 wrapper in which the name of the potential is defined
+  ...
+  else if(V1form=="harmonic") V1 = std::bind(V1harmonic,V1par,_1);
+  ...
+  ```
+  hence it is a function of a position (being a one-particle potential) and of two constant parameters, so in the ``init`` file it must be called in the following way
+  ```
+  V1form harmonic
+  V1pars 2 1.0 0.5
+  ```
+  where we set the potential to be centered at _x=0.5_ with harmonic constant _1.0_. The same remarks hold also for the interaction potential selected by ``V2form`` and ``V2pars``.
 
- // this is a part of the V1 wrapper in which the name of the potential is defined
- ...
- else if(V1form=="harmonic") V1 = std::bind(V1harmonic,V1par,_1);
- ...
- ```
- hence it is a function of a position (being a one-particle potential) and of two constant parameters, so in the ``init`` file it must be called in the following way
- ```
- V1form harmonic
- V1pars 2 1.0 0.5
- ```
- where we set the potential to be centered at _x=0.5_ with harmonic constant _1.0_. The same remarks hold also for the interaction potential selected by ``V2form`` and ``V2pars``.
-
-- The last three parameters are all related to the MC simulation. 
+- The last three parameters are all related to the MC simulation. The ``MCeach`` value can be chosen in order to avoid collecting too autocorrelated configurations for a subsequent analysis and measure of the data. This is obviously strongly related to the nature of the physical system one is studying. If a cold start is selected via ``MCstart`` equal to 0, then the simulation will start using a completely ordered first configuration: each particle trajectory is set as straight path, the particle separated by a given amount (which is reduced automatically if the boxlength is not big enough). In the case of hot start, the program will look for a ``confs`` file in the working directory and will read the last one (an integrity check is performed). This configuration will be used as start in the MC chain, and the outputs will be appended to the existing files.
