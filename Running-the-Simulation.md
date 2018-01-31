@@ -1,4 +1,4 @@
-For starters, compile the code through the ``makefile``. In this version there is no particular settings or environmental variable to be set but the ``-fopenmp`` flag which will activate the multi-thread mode with OPENMP. If you are not interested, just comment out this flag; conversely, take a look to the page [Settings OPENMP](https://github.com/ndrearu/1d_pimc/wiki/Settings-OPENMP) of this Wiki for details about the parallelization of the code.
+For starters, compile the code through the ``makefile``. In this version there is no particular settings or environmental variable to be set but the ``-fopenmp`` flag which will activate the multi-thread mode with OPENMP. If you are not interested, just comment out this flag; conversely, take a look to the page [Settings OPENMP][1] of this Wiki for details about the parallelization of the code.
 
 The executable file ``1d_pimc`` is placed into the ``bin/`` directory. From now on, lets suppose the ``init`` file to be in the ``data/`` directory. Then, the program runs via the following command:
 
@@ -83,7 +83,7 @@ Lets now see what happens when the programs run. If the parameters specified in 
  System temperature is 0.1
  PIMC Delta value set to 0.632456
  Path initialized with cold start
- Straigth paths in range [-0.948683,0.948683]
+ Straight paths in range [-0.948683,0.948683]
  Defined _OPENMP: using 2 threads
 
  [PIMC run]
@@ -92,3 +92,6 @@ Lets now see what happens when the programs run. If the parameters specified in 
 
  ////////////////
 ```
+The first part is just a rewrite of the ``init`` file correctly read. Then, when the ``PIMCClass`` is created, information about the system and the simulation are printed. Among them, the ``PIMCDelta` parameter is the size of the interval in which a random move is allowed; the dimensionless system temperature is just the inverse of the product _Nt*tau_; the ``_OPENMP`` variable is defined if ``-fopenmp`` flag is used to compile the code and the number of thread used is printed (see [Settings OPENMP][1] to know how to set the number of threads). Finally, the correct end of the MC run is signaled by the happy _Done!_ at the end and the results are printed to the output files.
+
+[1]: https://github.com/ndrearu/1d_pimc/wiki/Settings-OPENMP
