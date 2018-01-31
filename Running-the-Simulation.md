@@ -1,4 +1,4 @@
-For starters, compile the code through the ``makefile``. In this version there is no particular settings or environmental variable to be set but the ``-fopenmp`` flag which will activate the multi-thread mode with OPENMP. If you are not interested, just comment out this flag; conversely, take a look to the page [Settings OPENMP][1] of this Wiki for details about the parallelization of the code.
+For starters, compile the code through the ``makefile``. In this version there is no particular settings or environmental variable to be set but the ``-fopenmp`` flag which will activate the multi-thread mode with OPENMP. If you are not interested, just comment out this flag; conversely, take a look to the page [Settings OPENMP][1] of this Wiki for details about the parallelization of the code before using it.
 
 The executable file ``1d_pimc`` is placed into the ``bin/`` directory. From now on, lets suppose the ``init`` file to be in the ``data/`` directory. Then, the program runs via the following command:
 
