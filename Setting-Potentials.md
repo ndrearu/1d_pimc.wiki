@@ -31,7 +31,8 @@ Here it is explained how to add or modify a potential. The procedure is the same
       std::function<double(double)> V1;
       if(V1form=="nopotential") V1 = std::bind(V1nopotential,V1par,_1);
       else if(V1form=="harmonic") V1 = std::bind(V1harmonic,V1par,_1);
-      else if(V1form=="mexicanhat") V1 = std::bind(V1mexicanhat,V1par,_1); // here the new potential
+      // here the new potential
+      else if(V1form=="mexicanhat") V1 = std::bind(V1mexicanhat,V1par,_1);
       else return NULL;
 
       return V1;
