@@ -18,7 +18,24 @@ Here it is explained how to add or modify a potential. The procedure is the same
       return par[0]*(x-par[1])*(x-par[1]);
    }
 
-   double V1mexicanhat(double* par, double x){
+   double V1mexicanhat(double* par, double x){  // here the new potential
       return par[0]*(x**2-par[1])**2
    }
    ```
+3) Add the potential to the wrapper function in ``potentials.cc``, so that the program will bind it and use it in the ``PIMCClass`` if its name is indicated in the ``init`` file. Notice that there are two wrapper function corresponding, respectively, to the bind of the one-particle potential or of the interaction term.
+   ```c++
+   // this is a part of ``potential.cc`` corresponding to the V1 wrapper
+   std::function<double(double)> V1wrapper(std::string V1form, double* V1par){
+
+      using namespace std::placeholders; //to use _1,_2,...
+      std::function<double(double)> V1;
+      if(V1form=="nopotential") V1 = std::bind(V1nopotential,V1par,_1);
+      else if(V1form=="harmonic") V1 = std::bind(V1harmonic,V1par,_1);
+      else if(V1form=="mexicanhat") V1 = std::bind(V1mexicanhat,V1par,_1); // here the new potential
+      else return NULL;
+
+      return V1;
+   }
+   ```
+
+Done! You can call the new potential using the name ``mexicanhat`` in the ``init file``, specifying the number of parameters (that are 2 in our case) and their value.
