@@ -7,7 +7,7 @@ Here it is explained how to add or modify a potential. The procedure is the same
    double V1harmonic(double*,double);
    double V1mexicanhat(double*,double); // here the new potential
    ```
-2) Define the function in the library ``potential.cc``, just below the other:
+2) Define the function in the library ``potential.cc``, just below the other. Notice that in this version there is a maximum number of parameters that can be set in the ``PIMCParams`` structure (now it is set to 9).
    ```c++
    // this is a part of potential.cc
    double V1nopotential(double*, double){
