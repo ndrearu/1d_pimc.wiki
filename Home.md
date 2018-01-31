@@ -12,5 +12,6 @@ Here you will find some documentation about the code and how to use it. To get s
 2) [Overview and Structure](https://github.com/ndrearu/1d_pimc/wiki/Overview-and-Structure)
 3) [Running the Simulation](https://github.com/ndrearu/1d_pimc/wiki/Running-the-Simulation)
 4) [Setting Potentials](https://github.com/ndrearu/1d_pimc/wiki/Setting-Potentials)
-5) [Simulation Outputs](https://github.com/ndrearu/1d_pimc/wiki/Simulation-Outputs)
-6) [Upgrade and Modify the Code](https://github.com/ndrearu/1d_pimc/wiki/Upgrade-and-Modify-the-Code)
+5) [Settings OPENMP](https://github.com/ndrearu/1d_pimc/wiki/Settings-OPENMP)
+6) [Simulation Outputs](https://github.com/ndrearu/1d_pimc/wiki/Simulation-Outputs)
+7) [Upgrade and Modify the Code](https://github.com/ndrearu/1d_pimc/wiki/Upgrade-and-Modify-the-Code)
