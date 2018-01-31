@@ -1,1 +1,3 @@
-Page under construction...
+The ``1d_pimc`` program can be used in a multi-thread mode using OPENMP. Parallelization is applied to the update algorithm which represent the core of the MC simulation. Indeed, most of the running time is devoted to the MC steps, jumping from a configuration to another in the definition of the chain.
+
+The mode is activated by using the flag ``-fopenmp`` when compiling the code. In the ``makefile`` provided this option is not commented out, so remove it if needed.
