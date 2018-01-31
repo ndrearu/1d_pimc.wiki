@@ -8,8 +8,9 @@ Here you will find some documentation about the code and how to use it. To get s
 
 ## Contents
 
-1) [Overview and Structure](https://github.com/ndrearu/1d_pimc/wiki/Overview-and-Structure)
-2) [Running the Simulation](https://github.com/ndrearu/1d_pimc/wiki/Running-the-Simulation)
-3) [Setting Potentials](https://github.com/ndrearu/1d_pimc/wiki/Setting-Potentials)
-4) [Simulation Outputs](https://github.com/ndrearu/1d_pimc/wiki/Simulation-Outputs)
-5) [Upgrade and Modify the Code](https://github.com/ndrearu/1d_pimc/wiki/Upgrade-and-Modify-the-Code)
+1) [General Remarks](https://github.com/ndrearu/1d_pimc/wiki/General-Remarks)
+2) [Overview and Structure](https://github.com/ndrearu/1d_pimc/wiki/Overview-and-Structure)
+3) [Running the Simulation](https://github.com/ndrearu/1d_pimc/wiki/Running-the-Simulation)
+4) [Setting Potentials](https://github.com/ndrearu/1d_pimc/wiki/Setting-Potentials)
+5) [Simulation Outputs](https://github.com/ndrearu/1d_pimc/wiki/Simulation-Outputs)
+6) [Upgrade and Modify the Code](https://github.com/ndrearu/1d_pimc/wiki/Upgrade-and-Modify-the-Code)
