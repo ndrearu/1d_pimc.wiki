@@ -8,6 +8,6 @@ The code itself is very simple and structured so that it should be very easy to 
 
 - **Modify the potential wrapping**: This is also a TODO. Has explained in [Setting Potentials][1] section, adding a new potential require to make three modifications to the code and, no matter how it turns out to be simple, it is just abstruse. Also, there is no guard or control over the number of parameters needed by each potential (the ``init`` file integrity check works in this sense and makes all safe, but it is somehow ugly). Of course, the important feature that must be kept is the possibility to select the potential and modify its parameters _without_ re-compiling the code. However, for the sake of simplicity, a new way of wrap and bind the potential is preferred.
 
-- **Fixed seeds in random number generators**: In this versions, seed in the random number generators defined in ``pimclass.cc`` are in turn randomly generated. This is in contrast with the principle of reproducibility of the data, so it would be better to change this behavior.
+- **Fixed seeds in random number generators**: In this versions, seeds in the random number generators defined in ``pimclass.cc`` are in turn randomly generated. This is in contrast with the principle of reproducibility of the data, so it would be better to change this behavior.
 
 [1]: https://github.com/ndrearu/1d_pimc/wiki/Setting-Potentials
